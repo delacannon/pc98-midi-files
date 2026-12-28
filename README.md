@@ -6,9 +6,7 @@ A preservation archive of video game music (VGM) from the 1990s: Roland MT-32, S
 **Keywords:** PC-98 MIDI, PC-9801 music, retro game soundtrack, video game music preservation, chiptune, MT-32, SC-55, Japanese computer games.
 
 ## Included
-Active, Ail, Apricot, ASCII, Chat Noir, Custom, D.O, Gakken, Games Express, Great, Hot-B, Leaf, Plantech, Space Project, Westside, Witty Wolf.
-
-Some files are in game driver formats (`.MD`, `.M`, `.MMD`, `.MDX`) and need conversion to play.
+Active, ASCII, Chat Noir, Custom, D.O, Gakken, Games Express, Great, Hot-B, Leaf, Plantech, Space Project.
 
 ## Disclaimer
 This is a non-commercial fan project for preserving old video game music. All music and game titles are copyright of their respective composers, publishers and rights holders. No ownership is claimed and no license is granted. Please support official releases.
